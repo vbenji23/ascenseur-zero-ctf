@@ -6,7 +6,7 @@ CTF jouable entièrement dans le navigateur, sur le thème de la **sécurité d'
 
 ## Jouer
 
-- En ligne : activer GitHub Pages sur la branche `main` du dépôt, puis ouvrir l'URL fournie.
+- En ligne : activer GitHub Pages sur la branche `main` du dépôt, puis ouvrir l'URL fournie.   https://vbenji23.github.io/ascenseur-zero-ctf/
 - En local : ouvrir `index.html` dans un navigateur, sans serveur ni installation.
 
 ## Contenu
