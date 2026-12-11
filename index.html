@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ascenseur Zéro — CTF</title>
+  <meta name="description" content="CTF dans le navigateur : la cabine B monte chaque nuit à un étage qui n'existe pas. 25 drapeaux.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><div class="lcd sm"><span class="lcd-arrow">▲</span><span id="hdr-floor">00</span></div>
+      <div><b>ASCENSEUR ZÉRO</b><small>Tour Zénith · audit de sécurité</small></div></div>
+    <div class="stats"><span id="count">0/25</span><span id="score">0 pts</span></div>
+    <div id="progress" aria-hidden="true"><i></i></div>
+  </header>
+  <div class="shell">
+    <nav class="nav" aria-label="Applications"></nav>
+    <main></main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/apps.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
